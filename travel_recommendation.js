@@ -25,23 +25,23 @@ searchBtn.onclick = async () => {
     }
   }
 
-  if (destination.value.toLowerCase() === "countries") {
-    resultsEl.innerHTML = filtered[0]
-      .map((country) =>
-        country.cities
-          .map((city) =>
-            generateStructure(city.name, city.imageUrl, city.description)
-          )
-          .join("")
-      )
-      .join("");
-  } else {
-    resultsEl.innerHTML = filtered[0]
-      .map((item) => {
-        return generateStructure(item.name, item.imageUrl, item.description);
-      })
-      .join("");
+  if(filtered.length === 0){
+    for(let x = 0; x < data.countries.length; x++){
+        if(data.countries[x].name.toLowerCase().includes(destination.value.toLowerCase())){
+            filtered.push(data.countries[x].cities)
+        }
+    }
   }
+
+  if(filtered.length === 0){
+    alert("there were no matches")
+  }
+
+  resultsEl.innerHTML = filtered[0]
+    .map((item) => {
+      return generateStructure(item.name, item.imageUrl, item.description);
+    })
+    .join("");
 };
 
 clearBtn.onclick = () => {
