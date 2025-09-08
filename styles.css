@@ -1,0 +1,216 @@
+html, body{
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: 
+        linear-gradient(#6f6fa165, #6f6fa19c), 
+        url("./assets/city.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+.navBar{
+    display: flex;
+    justify-content: space-between;
+    background-color: #6f6fa1;
+    color: white;
+    padding: 8px;
+}
+
+.logo{
+    width: 4vw;
+    height: 8vh;
+}
+
+.name{
+    display: flex;
+    gap: 10px;
+}
+
+.title{
+    font-size: larger;
+    font-weight: bolder;
+    color: white;
+}
+
+.nav{
+    display: flex;
+    gap: 20px;
+    font-weight: bolder;
+    font-size: larger;
+    align-items: center;
+}
+
+.nav a{
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.search{
+    display: flex;
+    gap:5px;
+    align-items: center;
+}
+
+.search input{
+    height: 6vh;
+    width: 20vw;
+    border-radius: 5vh;
+    border: none;
+}
+
+.search button{
+    height: 6vh;
+    border-radius: 5vh;
+    background-color: #c5c553;
+
+}
+
+.active{
+    color: #c5c553;
+    text-decoration: underline;
+}
+
+.home{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.home h1{
+    font-size: 20vh;
+    color: white;
+    -webkit-text-stroke:1px black;
+    margin-bottom: 10px;
+}
+
+.home p{
+    color: white;
+}
+
+.about{
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.about h1{
+    color: white;
+    font-size: 10vh;
+    -webkit-text-stroke:1px black;
+}
+
+.about .text{
+    color: white;
+    background-color: #80808070;
+    padding: 25px;
+    border-radius: 2vh;
+}
+
+.team{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    color: white;
+    background-color: #80808070;
+    padding: 7px;
+    border-radius: 2vh;
+}
+
+.team div{
+    padding: 10px;
+    color: white;
+}
+
+.team p{
+    background-color: rgb(68, 68, 185);
+    padding: 5px;
+    text-align: center;
+    border-radius: 2vh;
+}
+
+.contact{
+    height: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10vw;
+}
+
+.contact h1{
+    color: white;
+    font-size: 10vh;
+    -webkit-text-stroke:1px black;
+}
+
+.contact .form{
+    padding: 20px;
+    border-radius: 2vh;
+    background-color: rgba(128, 128, 128, 0.651);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.first{
+    width: 30vw;
+    height: 5vh;
+    border-radius: 2vh;
+    border: none;
+}
+
+.mail{
+    width: 30vw;
+    height: 5vh;
+    border-radius: 2vh;
+    border: none;
+}
+
+.msg{
+    width: 30vw;
+    height: 15vh;
+    border-radius: 2vh;
+    border: none;
+}
+
+.contact button{
+    border-radius: 2vh;
+    height: 7vh;
+    background-color: #c5c553;
+}
+
+.styles{
+    position: absolute;
+}
+
+.results{
+    height: 80vh;
+    position: absolute;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: flex-start;
+    margin-right: 5vw;
+    margin-top: 12vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.item{
+    padding: 10px;
+    background-color: white;
+    color: black;
+    width: 30%;
+    border-radius: 2vh;
+}
+
+.recImg{
+    width: 100%;
+}

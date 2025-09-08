@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Recommendations</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="navBar">
+      <div class="name">
+        <img class="logo" src="./assets/logo.png" alt="logo" />
+        <p class="title">Travel</p>
+      </div>
+      <div class="nav">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a><p class="active">Contact Us</p></a>
+      </div>
+      <div class="search">
+        <input id="destination" type="text" placeholder="Enter a destination" />
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+      <div class="results"></div>
+    </div>
+    <div class="contact">
+      <h1>CONTACT US</h1>
+      <div class="form">
+        <input class="first" type="text" placeholder="name" />
+        <input class="mail" type="email" placeholder="name@example.com" />
+        <input class="msg" type="text" placeholder="message" />
+        <button>Submit</button>
+      </div>
+    </div>
+    <script src="travel_recommendation.js" defer></script>
+  </body>
+</html>
